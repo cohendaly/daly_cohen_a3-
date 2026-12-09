@@ -2,9 +2,347 @@
 <html lang="en-CA">
 <head>
 <meta charset="UTF-8">
-<title>dailsfilms — High School to OHL</title>
+<title>dailsfilms — Sports Videography &amp; Photography</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Rubik+Glitch&family=Sedgwick+Ave+Display&family=Syne:wght@700&display=swap" rel="stylesheet">
-<style> 
-  
+<style>
+* {
+  box-sizing: border-box;
+}
+
+/* Reference: W3Schools, "CSS scroll-behavior Property" (w3schools.com/cssref/pr_scroll-behavior.asp) */
+html {
+  scroll-behavior: smooth;
+  background-color: #0e0e0e;
+}
+
+body {
+  font-family: "IBM Plex Mono", monospace;
+  background-color: #141414;
+  color: #f5f5f5;
+  width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+  line-height: 1.65;
+}
+
+header {
+  display: grid;
+  grid-template-columns: 75% 25%;
+  padding: 36px 0;
+  border-bottom: 1px solid #262626;
+}
+
+.brand {
+  font-family: "Sedgwick Ave Display", cursive;
+  font-size: 26px;
+  letter-spacing: 0.02em;
+  text-align: right;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  display: inline-block;
+  margin-right: 28px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+a:link,
+a:visited {
+  color: #f5f5f5;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #e63946;
+}
+
+a:active {
+  color: #ff758f;
+}
+
+.red-line {
+  width: 14px;
+  height: 2px;
+  background-color: #e63946;
+  margin-bottom: 10px;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #f5f5f5;
+  margin: 0 0 12px 0;
+}
+
+h1 {
+  font-family: "Rubik Glitch", cursive;
+  font-size: 64px;
+  font-weight: 400;
+  line-height: 1.1;
+  margin: 0 0 22px 0;
+  letter-spacing: 0.01em;
+}
+
+h2 {
+  font-family: "Syne", sans-serif;
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 24px 0;
+  letter-spacing: -0.02em;
+}
+
+h3 {
+  font-family: "Syne", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 14px 0 8px 0;
+}
+
+.text-link {
+  font-size: 13px;
+  font-weight: 600;
+  border-bottom: 1px solid #f5f5f5;
+  padding-bottom: 3px;
+}
+
+/* Section 01 */
+.intro {
+  display: grid;
+  grid-template-columns: 57% 38%;
+  gap: 50px;
+  padding: 90px 20px 100px 50px;
+}
+
+.intro p {
+  max-width: 540px;
+  font-size: 14px;
+  color: #a3a3a3;
+  margin: 0 0 28px 0;
+}
+
+.df-logo {
+  width: 340px;
+  height: 340px;
+  border: 1px solid #262626;
+  background-color: #1f1f1f;
+}
+
+.df-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Section 02 */
+.section-block {
+  margin-bottom: 110px;
+}
+
+.featured-photos {
+  display: grid;
+  grid-template-columns: 25% 25% 25% 25%;
+  border-top: 1px solid #262626;
+  border-bottom: 1px solid #262626;
+}
+
+/* AI assisted Google Gemini: Added border left to fix missing outer left edge on first card, prompt: "every line was drawn except the far left" */
+.featured-photos div {
+  padding: 14px;
+  border-left: 1px solid #262626;
+  border-right: 1px solid #262626;
+}
+
+.featured-photos img {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.featured-photos p {
+  font-size: 12px;
+  color: #a3a3a3;
+  margin: 0;
+}
+
+/* Section 03 */
+.timeline-grid {
+  display: grid;
+  grid-template-columns: 48.8% 48.8%;
+  gap: 24px;
+}
+
+.timeline-grid div {
+  background-color: #1a1a1a;
+  border: 1px solid #262626;
+  padding: 20px;
+}
+
+.timeline-grid img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.timeline-grid p {
+  font-size: 14px;
+  color: #a3a3a3;
+  margin: 0;
+}
+
+/* Section 04 */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 57% 38%;
+  gap: 50px;
+  border: 1px solid #262626;
+  background-color: #1a1a1a;
+  padding: 40px;
+  margin-bottom: 80px;
+}
+
+.contact-grid p {
+  font-size: 14px;
+  color: #a3a3a3;
+  margin: 0 0 20px 0;
+}
+
+.contact-links {
+  padding-top: 20px;
+}
+
+footer {
+  border-top: 1px solid #262626;
+  padding: 36px 0 56px 0;
+  display: grid;
+  grid-template-columns: 50% 50%;
+  font-size: 13px;
+  color: #888888;
+}
+
+.footer-links {
+  text-align: right;
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <ul>
+    <li><a href="#about">About.</a></li>
+    <li><a href="#featured">Featured.</a></li>
+    <li><a href="#timeline">Timeline.</a></li>
+    <li><a href="#contact">Connect.</a></li>
+  </ul>
+  <div class="brand">dailsfilms.</div>
+</header>
+
+<!-- Section 01 -->
+<div id="about" class="intro">
+  <div>
+    <div class="red-line"></div>
+    <p class="label">01 &mdash; Sports Videography &amp; Photography</p>
+    <h1>dailsfilms.</h1>
+    <p>
+      Sports photo and video out of Waterloo, Ontario. Started <strong>dailsfilms</strong> in high school, fell in love with it, moved into university sports and <i>LUG</i> hockey, and now shooting in the OHL.
+    </p>
+    <a class="text-link" href="#featured">See the work.</a>
+  </div>
+  <div class="df-logo">
+    <img src="df-logo.jpeg" width="340" height="340" alt="dailsfilms brushed DF circle emblem">
+  </div>
+</div>
+
+<!-- Section 02 -->
+<div id="featured" class="section-block">
+  <div class="red-line"></div>
+  <p class="label">02 &mdash; Selected Frames</p>
+  <h2>Featured Work.</h2>
+  <div class="featured-photos">
+    <div>
+      <img src="oua1-2.jpg" width="280" height="330" alt="Waterloo football shot">
+      <p>OUA &mdash; East&mdash;West Bowl sideline.</p>
+    </div>
+    <div>
+      <img src="ohl2-2.jpg" width="280" height="330" alt="OHL arena rinkside frame">
+      <p>OHL &mdash; Arena game night.</p>
+    </div>
+    <div>
+      <img src="lug1-2.jpg" width="280" height="330" alt="LUG hockey holding cup">
+      <p>LUG &mdash; Glass-level action.</p>
+    </div>
+    <div>
+      <img src="hockey.jpg" width="280" height="330" alt="Hockey game coverage on the ice">
+      <p>Ice Level &mdash; Game coverage.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Section 03 -->
+<div id="timeline" class="section-block">
+  <div class="red-line"></div>
+  <p class="label">03 &mdash; High School to OHL</p>
+  <h2>The Progression.</h2>
+  <div class="timeline-grid">
+    <div>
+      <img src="doylehockey-2.jpg" width="525" height="280" alt="High school Mustangs hockey players on the ice">
+      <h3>01. High School.</h3>
+      <p>Where <strong>dailsfilms</strong> kicked off filming hockey, basketball, and wrestling for friends and teams and figuring out edits as I went. Thank you to Ms. Mclean for being a great mentor!</p>
+    </div>
+    <div>
+      <img src="oua-2.jpg" width="525" height="280" alt="University athletics video and photo work">
+      <h3>02. University.</h3>
+      <p>Shooting around university sports and campus events means quicker plays, tighter timelines, and getting more consistent behind the lens.</p>
+    </div>
+    <div>
+      <img src="lug-2.jpg" width="525" height="280" alt="Rinkside hockey coverage for LUG">
+      <h3>03. LUG.</h3>
+      <p><i>LUG</i> games were loud, messy, and fast, the energy that made me pick up a camera in the first place. Great practice catching raw emotion at ice level. Shooting right on the glass meant tracking unpredictable plays, capturing bench celebrations and mic'd up moments, and turning around tight game recaps under pressure before the night was even over.</p>
+    </div>
+    <div>
+      <img src="guelphstorm-2.jpg" width="525" height="280" alt="OHL game coverage in a major junior arena">
+      <h3>04. OHL.</h3>
+      <p>Stepping into OHL rinks, bigger buildings, faster hockey, and a big jump after years of shooting local games. Moving up to OHL arenas brought bigger crowds, faster plays, and higher production standards, shooting rinkside coverage and quick turn game edits at the major junior level after years on local ice.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Section 04 -->
+<div id="contact" class="contact-grid">
+  <div>
+    <div class="red-line"></div>
+    <p class="label">04 &mdash; Booking &amp; Inquiries</p>
+    <h2>Let's Connect.</h2>
+    <p>
+      Available in Waterloo, Cambridge, and surrounding Ontario rinks for game recaps, rinkside photography, mic'd-up videos, and player graphics.
+    </p>
+    <a class="text-link" href="#top">Back to top.</a>
+  </div>
+  <div class="contact-links">
+    <p class="label">Direct Links</p>
+    <p><a class="text-link" href="https://www.instagram.com/dailsfilms/" target="_blank">@dailsfilms on Instagram.</a></p>
+    <p><a class="text-link" href="mailto:c7daly@uwaterloo.ca">Email for shoots.</a></p>
+  </div>
+</div>
+
+<footer>
+  <div>dailsfilms. &mdash; High School to OHL</div>
+  <div class="footer-links">
+    <a href="https://www.instagram.com/dailsfilms/" target="_blank">Instagram.</a>   <a href="mailto:c7daly@uwaterloo.ca">Email.</a>
+  </div>
+</footer>
+
+</body>
+</html>
